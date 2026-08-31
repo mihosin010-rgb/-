@@ -1,1 +1,89 @@
 html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>너에게 보내는 편지</title>
+    <style>
+        body {
+            background-color: #f9f5f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Malgun Gothic', sans-serif;
+        }
+        .letter-container {
+            background: #ffffff;
+            width: 90%;
+            max-width: 450px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border: 1px solid #eaeaea;
+            box-sizing: border-box;
+        }
+        .header {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #f0d9cb;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+        .content {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #4a4a4a;
+            white-space: pre-wrap; /* 줄바꿈 유지 */
+            margin-bottom: 30px;
+        }
+        .footer {
+            text-align: right;
+            font-size: 0.95rem;
+            color: #666;
+            font-weight: bold;
+        }
+        .heart {
+            text-align: center;
+            font-size: 1.5rem;
+            color: #e74c3c;
+            margin-top: 20px;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="letter-container">
+        <!-- 받는 사람 -->
+        <div class="header">To. 소중한 사람에게</div>
+        
+        <!-- 편지 내용 -->
+        <div class="content">
+여기에 쓰고 싶은 편지 내용을 적으세요.
+줄바꿈을 하면 웹페이지에서도 그대로 줄바꿈이 적용됩니다.
+
+언제나 고맙고, 앞으로도 좋은 일만 가득하길 바랄게!
+        </div>
+        
+        <!-- 보낸 사람 및 날짜 -->
+        <div class="footer">
+            2026년 8월 31일<br>
+            From. 보낸이 이름
+        </div>
+
+        <!-- 움직이는 하트 아이콘 -->
+        <div class="heart">❤️</div>
+    </div>
+
+</body>
+</html>
